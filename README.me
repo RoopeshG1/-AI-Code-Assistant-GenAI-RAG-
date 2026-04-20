@@ -1,0 +1,149 @@
+# 💻 AI Code Assistant (GenAI + RAG)
+
+An **AI-powered Code Intelligence Platform** that analyzes, debugs, and improves code using **Retrieval-Augmented Generation (RAG)** and Large Language Models.
+
+---
+
+## 🚀 Features
+
+* 📄 Upload code files for analysis
+* 🔗 Analyze entire GitHub repositories
+* 📝 Paste code directly for instant feedback
+* 💬 Chat-based interface (like ChatGPT)
+* 🧠 AI-generated:
+
+  * Explanation
+  * Bug detection
+  * Improvements
+  * 🛠 Fixed code
+* ⚡ Real-time "Thinking..." UI feedback
+* 📋 Copy fixed code with one click
+
+---
+
+## 🧠 Tech Stack
+
+### 🔹 Backend
+
+* FastAPI
+* LangChain
+* FAISS (Vector Database)
+* HuggingFace Embeddings
+* Ollama (Mistral / LLaMA2)
+
+### 🔹 Frontend
+
+* React.js
+* Axios
+* Custom CSS (ChatGPT-style UI)
+
+---
+
+## 🏗️ Architecture
+
+User Input (File / GitHub / Paste Code)
+→ Document Processing
+→ Text Splitting
+→ Embeddings (HuggingFace)
+→ FAISS Vector Store
+→ Retriever
+→ LLM (Ollama)
+→ Structured JSON Response
+
+---
+
+## 📸 Demo
+
+> Add screenshots here after deployment
+
+---
+
+## ⚙️ Installation
+
+### 1️⃣ Clone Repository
+
+```bash
+git clone https://github.com/your-username/code-assistant.git
+cd code-assistant
+```
+
+---
+
+### 2️⃣ Backend Setup
+
+```bash
+cd backend
+python -m venv venv
+venv\Scripts\activate   # Windows
+
+pip install -r requirements.txt
+uvicorn main:app --reload
+```
+
+---
+
+### 3️⃣ Frontend Setup
+
+```bash
+cd frontend
+npm install
+npm start
+```
+
+---
+
+## 🌐 Usage
+
+1. Upload a file / GitHub repo / paste code
+2. Ask a question (e.g., "Find bugs")
+3. Get:
+
+   * Explanation
+   * Bugs
+   * Improvements
+   * Fixed Code
+
+---
+
+## 🔥 Example Output
+
+```json
+{
+  "explanation": ["Function calculates sum"],
+  "bugs": ["Division by zero"],
+  "improvements": ["Add error handling"],
+  "fixed_code": "def safe_divide(a,b): ..."
+}
+```
+
+---
+
+## 📌 Project Highlights
+
+* Built a **full-stack GenAI application**
+* Implemented **RAG pipeline for code understanding**
+* Designed **ChatGPT-like UI with real-time feedback**
+* Supports **multi-source input (file, GitHub, paste)**
+* Structured AI output for better readability
+
+---
+
+## 🚀 Future Improvements
+
+* Syntax highlighting (VS Code style)
+* Streaming responses (token-by-token output)
+* Diff view (original vs fixed code)
+* Deployment (Render + Vercel)
+
+---
+
+## 👨‍💻 Author
+
+**G. Roopesh**
+CSE Undergraduate | AI & ML Enthusiast
+
+---
+
+## ⭐ Support
+
+If you like this project, give it a ⭐ on GitHub!

@@ -1,0 +1,138 @@
+body {
+  margin: 0;
+  background: #0f172a;
+  color: white;
+  font-family: Arial;
+}
+
+.app {
+  text-align: center;
+}
+
+/* Layout */
+.split {
+  display: flex;
+  height: 85vh;
+}
+
+/* LEFT */
+.left {
+  width: 50%;
+  padding: 20px;
+  border-right: 1px solid #334155;
+  display: flex;
+  flex-direction: column;
+}
+
+/* RIGHT */
+.right {
+  width: 50%;
+  padding: 20px;
+}
+
+/* Inputs */
+.top-inputs {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* Chat */
+.chat {
+  flex: 1;
+  overflow-y: auto;
+  margin-top: 10px;
+}
+
+.chat-card {
+  margin-bottom: 15px;
+}
+
+/* Bubbles */
+.bubble {
+  padding: 10px;
+  border-radius: 10px;
+  margin: 5px 0;
+  text-align: left;
+}
+
+.user {
+  background: #2563eb;
+  text-align: right;
+}
+
+.ai {
+  background: #1e293b;
+}
+
+/* Source */
+.source-tag {
+  font-size: 12px;
+  background: #334155;
+  padding: 4px 8px;
+  border-radius: 6px;
+  display: inline-block;
+  margin-bottom: 8px;
+}
+
+/* Ask */
+.ask-bottom {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.ask-bottom input {
+  flex: 1;
+  padding: 10px;
+}
+
+button {
+  background: #38bdf8;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Code */
+textarea {
+  width: 100%;
+  height: 300px;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+}
+
+/* Fixed Code Block */
+.code-container {
+  position: relative;
+}
+
+.copy-btn {
+  position: absolute;
+  right: 10px;
+  top: 10px;
+  background: #334155;
+  border: none;
+  padding: 5px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  color: white;
+  font-size: 12px;
+}
+
+.code-block {
+  background: #020617;
+  padding: 10px;
+  border-radius: 8px;
+  overflow-x: auto;
+  color: #22c55e;
+  font-family: monospace;
+}
+
+/* Thinking */
+.thinking {
+  font-style: italic;
+  color: #94a3b8;
+}
